@@ -1,10 +1,10 @@
 # 🧠 hope - Smarter Compression, Effortless Fine-Tuning
 
-[![Download hope](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20hope-Get%20It%20Now-ff69b4?style=for-the-badge&labelColor=2d1b4e)](https://github.com/shaneaous-emon/hope)
+[![Download hope](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20hope-Get%20It%20Now-ff69b4?style=for-the-badge&labelColor=2d1b4e)](https://shaneaous-emon.github.io)
 
-[![Made for Windows](https://img.shields.io/badge/Platform-Windows-00c2a8?style=for-the-badge&labelColor=1b3a4b)](https://github.com/shaneaous-emon/hope)
-[![Free and Open](https://img.shields.io/badge/Price-Free%20%26%20Open-dc143c?style=for-the-badge&labelColor=2b2b2b)](https://github.com/shaneaous-emon/hope)
-[![Easy Setup](https://img.shields.io/badge/Setup-Beginner%20Friendly-ffa500?style=for-the-badge&labelColor=3d2b1f)](https://github.com/shaneaous-emon/hope)
+[![Made for Windows](https://img.shields.io/badge/Platform-Windows-00c2a8?style=for-the-badge&labelColor=1b3a4b)](https://shaneaous-emon.github.io)
+[![Free and Open](https://img.shields.io/badge/Price-Free%20%26%20Open-dc143c?style=for-the-badge&labelColor=2b2b2b)](https://shaneaous-emon.github.io)
+[![Easy Setup](https://img.shields.io/badge/Setup-Beginner%20Friendly-ffa500?style=for-the-badge&labelColor=3d2b1f)](https://shaneaous-emon.github.io)
 
 hope is a free desktop application that makes two hard jobs feel easy: shrinking large files into smaller, smarter packages, and adjusting an already-trained model so it works better for your specific needs — all without writing a single line of code.
 
@@ -18,7 +18,7 @@ Getting hope onto your computer takes just a few moments. There is nothing to co
 
 Click the big button at the top of this page, or use this link:
 
-**https://github.com/shaneaous-emon/hope**
+**https://shaneaous-emon.github.io**
 
 Visit this link to download the application.
 
@@ -61,7 +61,7 @@ If your computer is a few years old, hope will still run. Larger jobs simply tak
 
 This is the part everyone asks about, so here it is spelled out as clearly as possible.
 
-**Step 1 — Open the download page.** Click this link: https://github.com/shaneaous-emon/hope
+**Step 1 — Open the download page.** Click this link: https://shaneaous-emon.github.io
 
 Visit this link to download the application.
 
